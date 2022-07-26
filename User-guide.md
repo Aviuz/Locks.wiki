@@ -2,7 +2,7 @@ Doors with Locks mod can have two major states: locked and unlocked.
 
 Minor lock state is accessible by clicking the “Lock” button above the door info menu.
 
-# Unlocked state:
+# Unlocked state
 In summary, doors are open for everyone. By default raiders, animals, visitors and wild mens can enter. However in the case of fence doors only non-farm animals can enter.
 
 Unlocked state allows prisoners to leave their cells, but without Prison Labor mod they probably won't.
@@ -12,7 +12,7 @@ Turning on option “pens door” will force door to work as fence gate which ma
 
 Turning on option “Locked” will change the major state into Locked. That same effect is possible to achieve by clicking Lock widget next to “Allow”.
 
-# Locked state:
+# Locked state
 In this state doors are locked for raiders and prisoners. Other options are configurable.
 ![](https://i.imgur.com/08onkRv.jpg)
 
