@@ -20,7 +20,7 @@ In this state doors are locked for raiders and prisoners. Other options are conf
 * Visitors allowed - when turned off friendly caravans and wild mens can’t use these doors. It may not block arriving/leaving caravans (vanilla rimworld logic)
 * Children lock - when turned on only colony pawns old enough can use these doors. Condition is checked as greater or equals configured age. Age can be configured in mod options.
 * Pet doors - works only when owners are selected. When turned on, house pets (e.g. cats, rats) can also use these doors.
-* Pens doors - when turned on farm animals can use doors unless they get roped by a pawn.
+* Pens doors - when turned on farm animals can't use doors unless they get roped by a pawn.
 * Animals allowed - when turned off animals can't use these doors. This rule is checked as the last one.
 * Owners - assign paws as owners of rooms. Only assigned pawns can use them.
 
